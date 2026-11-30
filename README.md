@@ -4,6 +4,8 @@ I design and build reliable data platforms and ML infrastructure. My engineering
 
 ## Selected engineering work
 
+- **[Midnight Drop](https://github.com/Karan240997/midnight-drop)**: Crash and recover a synthetic ticket-sale pipeline. The [Incident Desk](https://midnight-drop-incident-desk.saikondapalli24.chatgpt.site) pairs an interactive drill with captured local Kafka, SQLite and dbt evidence.
+
 - **[GPU Capacity Allocation Simulator](https://github.com/Karan240997/Karan240997.github.io/tree/main/projects/gpu-capacity-allocation-simulator)**: A reproducible Python experiment comparing placement heuristics under rack locality, power budgets, and fragmentation constraints. Synthetic workload; no GPU hardware or production claims.
 
 ## Engineering focus
