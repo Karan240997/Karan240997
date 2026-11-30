@@ -13,4 +13,4 @@ I design and build reliable data platforms and ML infrastructure. My engineering
 - **GPU platforms:** Capacity and placement trade-offs, with Kubernetes serving and Slurm batch orchestration as portfolio tracks.
 - **Operator applications:** Interactive incident drills that expose decisions and evidence, not just charts.
 
-[Portfolio](https://karan240997.github.io/) · [LinkedIn](https://www.linkedin.com/in/saikaran/)
+[LinkedIn](https://www.linkedin.com/in/saikaran/)
