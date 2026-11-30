@@ -6,16 +6,16 @@ I design and build reliable data platforms and ML infrastructure. My engineering
 
 ### Payments and risk
 
-- **[Transaction Risk Lab](https://github.com/Karan240997/transaction-risk-lab)**: Held a fraud model that caught more fraud because it exceeded both analyst review capacity and the false-positive limit on a synthetic holdout.
-- **[Payment Reconciliation Warehouse](https://github.com/Karan240997/payment-reconciliation-warehouse)**: Reopens an approved close after source corrections, even when the net payout and variance stay unchanged.
-- **[Payment Lifecycle Service](https://github.com/Karan240997/payment-lifecycle-service)**: Replays a capture after a lost response and process restart while verifying that the ledger records one correct financial effect.
-- **[Dispute Evidence Agent](https://github.com/Karan240997/dispute-evidence-agent)**: Drafts read-only dispute evidence with citations and abstains when the supporting records are missing or conflict.
+- **[Transaction Risk Lab](https://github.com/Karan240997/transaction-risk-lab#shadow-review-capacity-deadline-replay)**: Same aggregate counts, different cases. Timed dispatch rules out hindsight reviews and duplicate capacity charges; the model remains on hold.
+- **[Payment Reconciliation Warehouse](https://github.com/Karan240997/payment-reconciliation-warehouse#incident-drill-a-smaller-refresh-double-counts-the-same-capture)**: A destination-only refresh double-counts a moved capture. Replace both affected dates without losing unrelated balances.
+- **[Payment Lifecycle Service](https://github.com/Karan240997/payment-lifecycle-service#incident-drill-two-identical-202s)**: Two identical pending responses hide different processor states. Retry the original operation to recover exactly one capture effect in the lab.
+- **[Dispute Evidence Agent](https://github.com/Karan240997/dispute-evidence-agent#failure-case-the-right-amount-on-the-wrong-capture)**: An equal amount is not evidence for the disputed capture. Require its exact reference and provenance before citing settlement.
 
 ### Data and ML infrastructure
 
 - **[Midnight Drop](https://github.com/Karan240997/midnight-drop)**: Crash and recover a synthetic ticket-sale pipeline. The [Incident Desk](https://midnight-drop-incident-desk.saikondapalli24.chatgpt.site) pairs an interactive drill with captured local Kafka, SQLite and dbt evidence.
 
-- **[Inference Black Box live demo](https://inference-black-box-demo.saikondapalli24.chatgpt.site/)**: Compare FIFO and deadline-aware scheduling on the same simulated worker-loss trace, then inspect a recorded local Kafka replay. No GPU hardware required.
+- **[Inference Black Box](https://github.com/Karan240997/inference-black-box)**: A lower p95 can hide more unserved requests. Compare policies in the [hosted incident replay](https://inference-black-box-demo.saikondapalli24.chatgpt.site/) and inspect the Kafka recovery trace. The serving workload is simulated.
 
 - **[GPU Capacity Allocation Simulator](https://github.com/Karan240997/Karan240997.github.io/tree/main/projects/gpu-capacity-allocation-simulator)**: A reproducible Python experiment comparing placement heuristics under rack locality, power budgets, and fragmentation constraints. Synthetic workload; no GPU hardware or production claims.
 
