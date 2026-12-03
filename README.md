@@ -4,6 +4,12 @@ I design and build reliable data platforms and ML infrastructure. My engineering
 
 ## Selected engineering work
 
+### Inference and model optimization
+
+- [Graph export across five Hugging Face families](https://github.com/Karan240997/inference-black-box/tree/main/inference-labs/export-guard/hf-matrix). All five small models passed strict export. Reloaded CPU graphs matched eager outputs at 20 held-out model/shape pairs.
+- [Paged KV decode in Triton](https://github.com/Karan240997/inference-black-box/tree/main/inference-labs/paged-kv-decode-attention). Follow one token through scattered cache pages, split softmax and FP32 reduction. The lab includes numerical checks, an arithmetic-intensity analysis and a CUDA-event harness for hardware measurements.
+- [Reproduce the inference experiments](https://github.com/Karan240997/inference-black-box/tree/main/inference-labs). Inspect seed-level INT4 quantization errors, two-rank residual storage, and paired CPU diffusion timings.
+
 ### Payments and risk
 
 - **[Transaction Risk Lab](https://github.com/Karan240997/transaction-risk-lab#shadow-review-capacity-deadline-replay)**: Same aggregate counts, different cases. Timed dispatch rules out hindsight reviews and duplicate capacity charges; the model remains on hold.
